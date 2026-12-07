@@ -221,6 +221,10 @@ Everyday options are plugin options. Set them with `/plugin configure` or in `/c
 
 The earlier routers this project studied, and what it took from each, are listed in [Architecture → Prior art](docs/ARCHITECTURE.md#prior-art): [jev-model-router](https://github.com/satviksinha/jev-model-router), [jev-claude-router](https://github.com/Flam1ngFir3ball/jev-claude-router), [pi-auto-router](https://github.com/lucasamonrc/pi-auto-router), [clef-router](https://github.com/Gjusev/clef-router), [claude-code-model-router](https://github.com/nobodyohm-web/claude-code-model-router) and Morph's router.
 
+## CI notifications
+
+Failed CI builds are reported to [Picokoi](https://picokoi.com/?utm_source=github&utm_medium=readme&utm_campaign=clef-model-router) as events by [picokoi-ping-action](https://github.com/AbelNavarro/picokoi-ping-action).
+
 ## License
 
 [Apache-2.0](LICENSE). Not affiliated with Anthropic or Cloudflare.
